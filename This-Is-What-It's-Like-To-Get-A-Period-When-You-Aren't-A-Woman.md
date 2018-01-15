@@ -9,9 +9,11 @@ We asked the BuzzFeed Community to tell us about their periods, and we heard fro
 Here's what they had to share about what it's like to bleed when you're not a woman.
 
 **1. "But you're a guy...guys don't get periods?"**
+
 Whenever my period comes, all my friends will hear about it. I always complain to my mother and sister, too, but that's the extent of talking about it with family for me.I am transgender (FTM) so it can be difficult to have a period in general, but from personal experience, I haven't had any social struggles with it. Maybe the occasional, "But you're a guy...guys don't get periods?" Not all men get them; some of us do, so just deal with it.—Evan, 14, Australia
 
 **2. "Any gender can bleed."**
+
 With female friends that I am out to it’s fair talk, as with my partner.
 As a trans guy it’s hard. Scientifically I know until testosterone injections kick in, it’s gonna happen, but I still can't help but pray that this month is the last. Not because my periods are painful, long, or heavy, but because tampon ad slogans are relevant to cis women. Any gender can bleed.
 —Anonymous, 18, New Zealand
